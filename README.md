@@ -1,5 +1,4 @@
-- 👋 Hi, I’m @prakhar9588
-- 👀 "There is no spoon" 
+"There is no spoon" 
 - 🌱
 
 <!---
